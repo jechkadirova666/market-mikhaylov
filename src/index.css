@@ -1,0 +1,36 @@
+/* Глобальный сброс для удаления ВСЕХ белых рамок */
+html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-color: #000000 !important;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Кастомный серый скроллбар для ВСЕГО сайта */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 5px;
+  border: 2px solid #000000;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+/* Анимация карточек */
+.premium-card {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+.premium-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: #006fee !important;
+  box-shadow: 0 20px 40px rgba(0, 111, 238, 0.2) !important;
+}
